@@ -1,7 +1,10 @@
 ### JC Abucay
 
-Currently building my backend fundamentals and interview-readiness in the open — see [learnix](https://github.com/abukix/learnix).
+Site Reliability Engineer moving into AI platform engineering and MLOps. I care about systems that are measurable, reliable, and cost-aware.
 
-AWS DevOps / Kubernetes / SRE bootcamp starting soon — project repos will show up here once that begins.
+- 📒 [learnix](https://github.com/abukix/learnix): my DevOps engineering notes, written in my own words and framed for interviews
+- 🛠️ [dotfiles](https://github.com/abukix/dotfiles): my Linux and macOS setup, managed with chezmoi and mise
 
-📍 Cebu, Philippines · [abukix.dev](https://abukix.dev)
+**Working with and learning:** Linux · Kubernetes · Docker · Python · Go · AWS · Terraform · CI/CD
+
+📍 Cebu, Philippines
